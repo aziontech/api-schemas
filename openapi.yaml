@@ -98,12 +98,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '201':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/ApplicationResponse'
-          description: Application created successfully.
+          description: Application creation accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -187,12 +187,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/ApplicationResponse'
-          description: Application updated successfully.
+          description: Application update accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -233,12 +233,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/ApplicationResponse'
-          description: Application partially updated successfully.
+          description: Application partial update accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -273,12 +273,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/DeleteResponse'
-          description: Application deleted successfully.
+                $ref: '#/components/schemas/DeleteAsyncResponse'
+          description: Application deletion accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -322,12 +322,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '201':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/ApplicationResponse'
-          description: Application cloned successfully.
+          description: Application clone accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -736,12 +736,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '201':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/DeviceGroupResponse'
-          description: Device group created successfully.
+          description: Device group creation accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -839,12 +839,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/DeviceGroupResponse'
-          description: Device group updated successfully.
+          description: Device group update accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -892,12 +892,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/DeviceGroupResponse'
-          description: Device group partially updated successfully.
+          description: Device group partial update accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -939,12 +939,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/DeleteResponse'
-          description: Device group deleted successfully.
+                $ref: '#/components/schemas/DeleteAsyncResponse'
+          description: Device group deletion accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -1061,12 +1061,13 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '201':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/FunctionInstanceResponse'
-          description: Application function instance created successfully.
+          description: Application function instance creation accepted and processing
+            asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -1165,12 +1166,13 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/FunctionInstanceResponse'
-          description: Application function instance updated successfully.
+          description: Application function instance update accepted and processing
+            asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -1218,12 +1220,13 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/FunctionInstanceResponse'
-          description: Application function instance partially updated successfully.
+          description: Application function instance partial update accepted and processing
+            asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -1265,12 +1268,13 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/DeleteResponse'
-          description: Application function instance deleted successfully.
+                $ref: '#/components/schemas/DeleteAsyncResponse'
+          description: Application function instance deletion accepted and processing
+            asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -1402,12 +1406,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '201':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/RequestPhaseRuleResponse'
-          description: Application request rule created successfully.
+          description: Application request rule creation accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -1505,12 +1509,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/RequestPhaseRuleResponse'
-          description: Application request rule updated successfully.
+          description: Application request rule update accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -1558,12 +1562,13 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/RequestPhaseRuleResponse'
-          description: Application request rule partially updated successfully.
+          description: Application request rule partial update accepted and processing
+            asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -1605,12 +1610,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/DeleteResponse'
-          description: Application request rule deleted successfully.
+                $ref: '#/components/schemas/DeleteAsyncResponse'
+          description: Application request rule deletion accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -1653,12 +1658,13 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/PaginatedRequestPhaseRuleList'
-          description: Application request rules order updated successfully.
+          description: Application request rules order update accepted and processing
+            asynchronously.
         '400':
           $ref: '#/components/responses/BadRequest'
         '404':
@@ -1790,12 +1796,13 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '201':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/ResponsePhaseRuleResponse'
-          description: Application response rule created successfully.
+          description: Application response rule creation accepted and processing
+            asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -1893,12 +1900,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/ResponsePhaseRuleResponse'
-          description: Application response rule updated successfully.
+          description: Application response rule update accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -1946,12 +1953,13 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/ResponsePhaseRuleResponse'
-          description: Application response rule partially updated successfully.
+          description: Application response rule partial update accepted and processing
+            asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -1993,12 +2001,13 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/DeleteResponse'
-          description: Application response rule deleted successfully.
+                $ref: '#/components/schemas/DeleteAsyncResponse'
+          description: Application response rule deletion accepted and processing
+            asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -2041,12 +2050,13 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/PaginatedResponsePhaseRuleList'
-          description: Application response rules order updated successfully.
+          description: Application response rules order update accepted and processing
+            asynchronously.
         '400':
           $ref: '#/components/responses/BadRequest'
         '404':
@@ -2512,12 +2522,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '201':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/ConnectorResponse'
-          description: Connector created successfully.
+          description: Connector creation accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -2600,12 +2610,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/ConnectorResponse'
-          description: Connector updated successfully.
+          description: Connector update accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -2646,12 +2656,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/ConnectorResponse'
-          description: Connector partially updated successfully.
+          description: Connector partial update accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -2686,12 +2696,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/DeleteResponse'
-          description: Connector deleted successfully.
+                $ref: '#/components/schemas/DeleteAsyncResponse'
+          description: Connector deletion accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -2796,12 +2806,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '201':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/CustomPageResponse'
-          description: Custom page created successfully.
+          description: Custom page creation accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -2885,12 +2895,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/CustomPageResponse'
-          description: Custom page updated successfully.
+          description: Custom page update accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -2931,12 +2941,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/CustomPageResponse'
-          description: Custom page partially updated successfully.
+          description: Custom page partial update accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -2971,12 +2981,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/DeleteResponse'
-          description: Custom page deleted successfully.
+                $ref: '#/components/schemas/DeleteAsyncResponse'
+          description: Custom page deletion accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -5185,12 +5195,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '201':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/FirewallResponse'
-          description: Firewall created successfully.
+          description: Firewall creation accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -5274,12 +5284,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/FirewallResponse'
-          description: Firewall updated successfully.
+          description: Firewall update accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -5320,12 +5330,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/FirewallResponse'
-          description: Firewall partially updated successfully.
+          description: Firewall partial update accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -5360,12 +5370,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/DeleteResponse'
-          description: Firewall deleted successfully.
+                $ref: '#/components/schemas/DeleteAsyncResponse'
+          description: Firewall deletion accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -5408,12 +5418,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '201':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/FirewallResponse'
-          description: Firewall cloned successfully.
+          description: Firewall clone accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -5530,12 +5540,13 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '201':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/FirewallFunctionInstanceResponse'
-          description: Firewall function instance created successfully.
+          description: Firewall function instance creation accepted and processing
+            asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -5634,12 +5645,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/FirewallFunctionInstanceResponse'
-          description: Firewall function instance updated successfully.
+          description: Firewall function instance update accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -5687,12 +5698,13 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/FirewallFunctionInstanceResponse'
-          description: Firewall function instance partially updated successfully.
+          description: Firewall function instance partial update accepted and processing
+            asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -5734,12 +5746,13 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/DeleteResponse'
-          description: Firewall function instance deleted successfully.
+                $ref: '#/components/schemas/DeleteAsyncResponse'
+          description: Firewall function instance deletion accepted and processing
+            asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -5871,12 +5884,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '201':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/FirewallRuleResponse'
-          description: Firewall rule created successfully.
+          description: Firewall rule creation accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -5974,12 +5987,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/FirewallRuleResponse'
-          description: Firewall rule updated successfully.
+          description: Firewall rule update accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -6027,12 +6040,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/FirewallRuleResponse'
-          description: Firewall rule partially updated successfully.
+          description: Firewall rule partial update accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -6074,12 +6087,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/DeleteResponse'
-          description: Firewall rule deleted successfully.
+                $ref: '#/components/schemas/DeleteAsyncResponse'
+          description: Firewall rule deletion accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -6122,12 +6135,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/PaginatedFirewallRuleList'
-          description: Firewall rules order updated successfully.
+          description: Firewall rules order update accepted and processing asynchronously.
         '400':
           $ref: '#/components/responses/BadRequest'
         '404':
@@ -6242,12 +6255,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '201':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/FunctionResponse'
-          description: Function created successfully.
+          description: Function creation accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -6331,12 +6344,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/FunctionResponse'
-          description: Function updated successfully.
+          description: Function update accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -6377,12 +6390,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/FunctionResponse'
-          description: Function partially updated successfully.
+          description: Function partial update accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -6417,12 +6430,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/DeleteResponse'
-          description: Function deleted successfully.
+                $ref: '#/components/schemas/DeleteAsyncResponse'
+          description: Function deletion accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -7860,12 +7873,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '201':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/WAFResponse'
-          description: WAF created successfully.
+          description: WAF creation accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -7949,12 +7962,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/WAFResponse'
-          description: WAF updated successfully.
+          description: WAF update accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -7995,12 +8008,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/WAFResponse'
-          description: WAF partially updated successfully.
+          description: WAF partial update accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -8035,12 +8048,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/DeleteResponse'
-          description: WAF deleted successfully.
+                $ref: '#/components/schemas/DeleteAsyncResponse'
+          description: WAF deletion accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -8083,12 +8096,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '201':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/WAFResponse'
-          description: WAF cloned successfully.
+          description: WAF clone accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -8221,12 +8234,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '201':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/WAFRuleResponse'
-          description: WAF rule created successfully.
+          description: WAF exception creation accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -8324,12 +8337,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/WAFRuleResponse'
-          description: WAF rule updated successfully.
+          description: WAF exception update accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -8377,12 +8390,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/WAFRuleResponse'
-          description: WAF rule partially updated successfully.
+          description: WAF exception partial update accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -8424,12 +8437,12 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
+        '202':
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/DeleteResponse'
-          description: WAF rule deleted successfully.
+                $ref: '#/components/schemas/DeleteAsyncResponse'
+          description: WAF exception deletion accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
         '403':
@@ -8557,12 +8570,6 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '201':
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/WorkloadResponse'
-          description: Workload created successfully.
         '202':
           content:
             application/json:
@@ -8652,12 +8659,6 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/WorkloadResponse'
-          description: Workload updated successfully.
         '202':
           content:
             application/json:
@@ -8704,12 +8705,6 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/WorkloadResponse'
-          description: Workload partially updated successfully.
         '202':
           content:
             application/json:
@@ -8750,17 +8745,11 @@ paths:
       - TokenAuth: []
       - BearerAuth: []
       responses:
-        '200':
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/DeleteResponse'
-          description: Workload deleted successfully.
         '202':
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/DeleteResponse'
+                $ref: '#/components/schemas/DeleteAsyncResponse'
           description: Workload deletion accepted and processing asynchronously.
         '401':
           $ref: '#/components/responses/Unauthorized'
@@ -11911,21 +11900,6 @@ components:
       - name
       title: ApplicationRequest
       additionalProperties: false
-    ApplicationResponse:
-      type: object
-      properties:
-        state:
-          type: string
-          default: executed
-          pattern: .*
-          minLength: 1
-          maxLength: 8
-        data:
-          $ref: '#/components/schemas/Application'
-      required:
-      - data
-      title: ApplicationResponse
-      additionalProperties: false
     ApplicationResponsePhaseRuleEngineOrderRequest:
       type: object
       properties:
@@ -13185,20 +13159,16 @@ components:
       - pages
       title: CustomPageRequest
       additionalProperties: false
-    CustomPageResponse:
+    DeleteAsyncResponse:
       type: object
       properties:
         state:
           type: string
-          default: executed
+          default: pending
           pattern: .*
           minLength: 1
           maxLength: 8
-        data:
-          $ref: '#/components/schemas/CustomPage'
-      required:
-      - data
-      title: CustomPageResponse
+      title: DeleteAsyncResponse
       additionalProperties: false
     DeviceGroup:
       type: object
@@ -13246,21 +13216,6 @@ components:
       - name
       - user_agent
       title: DeviceGroupRequest
-      additionalProperties: false
-    DeviceGroupResponse:
-      type: object
-      properties:
-        state:
-          type: string
-          default: executed
-          pattern: .*
-          minLength: 1
-          maxLength: 8
-        data:
-          $ref: '#/components/schemas/DeviceGroup'
-      required:
-      - data
-      title: DeviceGroupResponse
       additionalProperties: false
     DnsResolutionEnum:
       enum:
@@ -14407,21 +14362,6 @@ components:
       - name
       title: FirewallFunctionInstanceRequest
       additionalProperties: false
-    FirewallFunctionInstanceResponse:
-      type: object
-      properties:
-        state:
-          type: string
-          default: executed
-          pattern: .*
-          minLength: 1
-          maxLength: 8
-        data:
-          $ref: '#/components/schemas/FirewallFunctionInstance'
-      required:
-      - data
-      title: FirewallFunctionInstanceResponse
-      additionalProperties: false
     FirewallModule:
       type: object
       description: 'Serializer for individual modules in Firewall.
@@ -14499,21 +14439,6 @@ components:
       required:
       - name
       title: FirewallRequest
-      additionalProperties: false
-    FirewallResponse:
-      type: object
-      properties:
-        state:
-          type: string
-          default: executed
-          pattern: .*
-          minLength: 1
-          maxLength: 8
-        data:
-          $ref: '#/components/schemas/Firewall'
-      required:
-      - data
-      title: FirewallResponse
       additionalProperties: false
     FirewallRule:
       type: object
@@ -14627,21 +14552,6 @@ components:
       - criteria
       - name
       title: FirewallRuleRequest
-      additionalProperties: false
-    FirewallRuleResponse:
-      type: object
-      properties:
-        state:
-          type: string
-          default: executed
-          pattern: .*
-          minLength: 1
-          maxLength: 8
-        data:
-          $ref: '#/components/schemas/FirewallRule'
-      required:
-      - data
-      title: FirewallRuleResponse
       additionalProperties: false
     FunctionInstance:
       type: object
@@ -14867,36 +14777,6 @@ components:
       - function
       - name
       title: FunctionInstanceRequest
-      additionalProperties: false
-    FunctionInstanceResponse:
-      type: object
-      properties:
-        state:
-          type: string
-          default: executed
-          pattern: .*
-          minLength: 1
-          maxLength: 8
-        data:
-          $ref: '#/components/schemas/FunctionInstance'
-      required:
-      - data
-      title: FunctionInstanceResponse
-      additionalProperties: false
-    FunctionResponse:
-      type: object
-      properties:
-        state:
-          type: string
-          default: executed
-          pattern: .*
-          minLength: 1
-          maxLength: 8
-        data:
-          $ref: '#/components/schemas/Functions'
-      required:
-      - data
-      title: FunctionResponse
       additionalProperties: false
     HMAC:
       type: object
@@ -17907,21 +17787,6 @@ components:
       - name
       title: RequestPhaseRuleRequest
       additionalProperties: false
-    RequestPhaseRuleResponse:
-      type: object
-      properties:
-        state:
-          type: string
-          default: executed
-          pattern: .*
-          minLength: 1
-          maxLength: 8
-        data:
-          $ref: '#/components/schemas/RequestPhaseRule'
-      required:
-      - data
-      title: RequestPhaseRuleResponse
-      additionalProperties: false
     ResponsePhaseBehavior:
       oneOf:
       - $ref: '#/components/schemas/BehaviorNoArgs'
@@ -18082,21 +17947,6 @@ components:
       - criteria
       - name
       title: ResponsePhaseRuleRequest
-      additionalProperties: false
-    ResponsePhaseRuleResponse:
-      type: object
-      properties:
-        state:
-          type: string
-          default: executed
-          pattern: .*
-          minLength: 1
-          maxLength: 8
-        data:
-          $ref: '#/components/schemas/ResponsePhaseRule'
-      required:
-      - data
-      title: ResponsePhaseRuleResponse
       additionalProperties: false
     RuleIdEnum:
       enum:
@@ -19011,21 +18861,6 @@ components:
       - name
       title: WAFRequest
       additionalProperties: false
-    WAFResponse:
-      type: object
-      properties:
-        state:
-          type: string
-          default: executed
-          pattern: .*
-          minLength: 1
-          maxLength: 8
-        data:
-          $ref: '#/components/schemas/WAF'
-      required:
-      - data
-      title: WAFResponse
-      additionalProperties: false
     WAFRule:
       type: object
       properties:
@@ -19826,21 +19661,6 @@ components:
       - name
       title: WAFRuleRequest
       additionalProperties: false
-    WAFRuleResponse:
-      type: object
-      properties:
-        state:
-          type: string
-          default: executed
-          pattern: .*
-          minLength: 1
-          maxLength: 8
-        data:
-          $ref: '#/components/schemas/WAFRule'
-      required:
-      - data
-      title: WAFRuleResponse
-      additionalProperties: false
     Workload:
       type: object
       properties:
@@ -19976,12 +19796,192 @@ components:
       - name
       title: WorkloadRequest
       additionalProperties: false
+    ApplicationResponse:
+      type: object
+      properties:
+        state:
+          type: string
+          default: pending
+          pattern: .*
+          minLength: 1
+          maxLength: 8
+        data:
+          $ref: '#/components/schemas/Application'
+      required:
+      - data
+      title: ApplicationResponse
+      additionalProperties: false
+    CustomPageResponse:
+      type: object
+      properties:
+        state:
+          type: string
+          default: pending
+          pattern: .*
+          minLength: 1
+          maxLength: 8
+        data:
+          $ref: '#/components/schemas/CustomPage'
+      required:
+      - data
+      title: CustomPageResponse
+      additionalProperties: false
+    DeviceGroupResponse:
+      type: object
+      properties:
+        state:
+          type: string
+          default: pending
+          pattern: .*
+          minLength: 1
+          maxLength: 8
+        data:
+          $ref: '#/components/schemas/DeviceGroup'
+      required:
+      - data
+      title: DeviceGroupResponse
+      additionalProperties: false
+    FirewallResponse:
+      type: object
+      properties:
+        state:
+          type: string
+          default: pending
+          pattern: .*
+          minLength: 1
+          maxLength: 8
+        data:
+          $ref: '#/components/schemas/Firewall'
+      required:
+      - data
+      title: FirewallResponse
+      additionalProperties: false
+    FirewallFunctionInstanceResponse:
+      type: object
+      properties:
+        state:
+          type: string
+          default: pending
+          pattern: .*
+          minLength: 1
+          maxLength: 8
+        data:
+          $ref: '#/components/schemas/FirewallFunctionInstance'
+      required:
+      - data
+      title: FirewallFunctionInstanceResponse
+      additionalProperties: false
+    FirewallRuleResponse:
+      type: object
+      properties:
+        state:
+          type: string
+          default: pending
+          pattern: .*
+          minLength: 1
+          maxLength: 8
+        data:
+          $ref: '#/components/schemas/FirewallRule'
+      required:
+      - data
+      title: FirewallRuleResponse
+      additionalProperties: false
+    FunctionResponse:
+      type: object
+      properties:
+        state:
+          type: string
+          default: pending
+          pattern: .*
+          minLength: 1
+          maxLength: 8
+        data:
+          $ref: '#/components/schemas/Functions'
+      required:
+      - data
+      title: FunctionResponse
+      additionalProperties: false
+    FunctionInstanceResponse:
+      type: object
+      properties:
+        state:
+          type: string
+          default: pending
+          pattern: .*
+          minLength: 1
+          maxLength: 8
+        data:
+          $ref: '#/components/schemas/FunctionInstance'
+      required:
+      - data
+      title: FunctionInstanceResponse
+      additionalProperties: false
+    RequestPhaseRuleResponse:
+      type: object
+      properties:
+        state:
+          type: string
+          default: pending
+          pattern: .*
+          minLength: 1
+          maxLength: 8
+        data:
+          $ref: '#/components/schemas/RequestPhaseRule'
+      required:
+      - data
+      title: RequestPhaseRuleResponse
+      additionalProperties: false
+    ResponsePhaseRuleResponse:
+      type: object
+      properties:
+        state:
+          type: string
+          default: pending
+          pattern: .*
+          minLength: 1
+          maxLength: 8
+        data:
+          $ref: '#/components/schemas/ResponsePhaseRule'
+      required:
+      - data
+      title: ResponsePhaseRuleResponse
+      additionalProperties: false
+    WAFResponse:
+      type: object
+      properties:
+        state:
+          type: string
+          default: pending
+          pattern: .*
+          minLength: 1
+          maxLength: 8
+        data:
+          $ref: '#/components/schemas/WAF'
+      required:
+      - data
+      title: WAFResponse
+      additionalProperties: false
+    WAFRuleResponse:
+      type: object
+      properties:
+        state:
+          type: string
+          default: pending
+          pattern: .*
+          minLength: 1
+          maxLength: 8
+        data:
+          $ref: '#/components/schemas/WAFRule'
+      required:
+      - data
+      title: WAFRuleResponse
+      additionalProperties: false
     WorkloadResponse:
       type: object
       properties:
         state:
           type: string
-          default: executed
+          default: pending
           pattern: .*
           minLength: 1
           maxLength: 8
@@ -20087,21 +20087,6 @@ components:
           storage: '#/components/schemas/ConnectorStorageRequest'
           live_ingest: '#/components/schemas/ConnectorLiveIngestRequest'
       title: ConnectorRequest
-    ConnectorResponse:
-      type: object
-      properties:
-        state:
-          type: string
-          default: executed
-          pattern: .*
-          minLength: 1
-          maxLength: 8
-        data:
-          $ref: '#/components/schemas/Connector'
-      required:
-      - data
-      title: ConnectorResponse
-      additionalProperties: false
     ApplicationCriterionField:
       type: object
       description: 'The criterion which will be evaluated to define if the configured
@@ -21161,6 +21146,21 @@ components:
           specific_query_string_name: '#/components/schemas/WAFExceptionSpecificConditionOnNameRequest'
           specific_query_string_value: '#/components/schemas/WAFExceptionSpecificConditionOnValueRequest'
       title: WAFExceptionConditionRequest
+    ConnectorResponse:
+      type: object
+      properties:
+        state:
+          type: string
+          default: pending
+          pattern: .*
+          minLength: 1
+          maxLength: 8
+        data:
+          $ref: '#/components/schemas/Connector'
+      required:
+      - data
+      title: ConnectorResponse
+      additionalProperties: false
     DatabaseDetail:
       type: object
       description: Detailed database representation with extended status information.
